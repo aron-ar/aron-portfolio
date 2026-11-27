@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import CardHome from "../components/CardHome";
-import "../styles/Home.css";
+import "../styles/home.css";
 
 function Home() {
   return (
