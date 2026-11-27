@@ -2,10 +2,6 @@ import { Link } from "react-router-dom";
 
 function Home() {
   return (
-    // <section className="container">
-    //   <h1>Hello, I'm Aron.</h1>
-    //   <p>Welcome to my personal portfolio.</p>
-    // </section>
     <div>
 
       {/* HERO SECTION: Main introduction */}
