@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import CardHome from "../components/CardHome";
 import "../styles/Home.css";
 
 function Home() {
@@ -75,38 +76,23 @@ function Home() {
 
         <div className="project-list">
 
-          <div className="project-card">
-            <h3>Manufacturing Data Analytics</h3>
-            <p>
-              A project focused on modeling and integrating
-              manufacturing data using ISA-95 concepts.
-            </p>
-            <p className="project-tech">
-              ISA-95 · Data Modeling · BI
-            </p>
-          </div>
+          <CardHome
+            title="Manufacturing Data Analytics"
+            description="A project focused on modeling and integrating manufacturing data using ISA-95 concepts."
+            technologies="ISA-95 · Data Modeling · BI"
+          />
 
-          <div className="project-card">
-            <h3>Personal Item Inventory</h3>
-            <p>
-              A web application designed to organize,
-              search and manage personal belongings.
-            </p>
-            <p className="project-tech">
-              React · JavaScript · CSS
-            </p>
-          </div>
+          <CardHome
+            title="Personal Item Inventory"
+            description="A web application designed to organize, search and manage personal belongings."
+            technologies="React · JavaScript · CSS"
+          />
 
-          <div className="project-card">
-            <h3>Power BI & Business Intelligence</h3>
-            <p>
-              Business intelligence solutions focused on
-              data analysis and interactive dashboards.
-            </p>
-            <p className="project-tech">
-              Power BI · DAX · Power Query
-            </p>
-          </div>
+          <CardHome
+            title="Power BI & Business Intelligence"
+            description="Business intelligence solutions focused on data analysis and interactive dashboards."
+            technologies="Power BI · DAX · Power Query"
+          />
 
         </div>
 

@@ -1,3 +1,5 @@
+import CardAbout from "../components/CardAbout";
+
 import "../styles/about.css";
 
 
@@ -38,16 +40,11 @@ function About() {
       <section className="about-section">
         <h2>Education</h2>
 
-        <div className="about-card">
-          <h3>IT Innovations in Business</h3>
-          <h4 className="card-subtitle">
-            Ural Federal University
-          </h4>
-          <p>
-            Focused on the application of information
-            technologies and innovation in business.
-          </p>
-        </div>
+        <CardAbout
+          title="IT Innovations in Business"
+          subtitle="Ural Federal University"
+          description="Focused on the application of information technologies and innovation in business."
+        />
       </section>
 
       <section className="about-section">
@@ -77,37 +74,25 @@ function About() {
         <h2>Areas of Interest</h2>
 
         <div className="interests-grid">
-          <div className="about-card">
-            <h3>Data Analytics</h3>
-            <p>
-              Turning data into useful information for
-              business decisions.
-            </p>
-          </div>
+          <CardAbout
+            title="Data Analytics"
+            description="Turning data into useful information for business decisions."
+          />
 
-          <div className="about-card">
-            <h3>Data Governance</h3>
-            <p>
-              Improving how organizations manage,
-              control, and use their data.
-            </p>
-          </div>
+          <CardAbout
+            title="Data Governance"
+            description="Improving how organizations manage, control, and use their data."
+          />
 
-          <div className="about-card">
-            <h3>Process Optimization</h3>
-            <p>
-              Exploring ways to make business processes
-              more efficient through technology.
-            </p>
-          </div>
+          <CardAbout
+            title="Process Optimization"
+            description="Exploring ways to make business processes more efficient through technology."
+          />
 
-          <div className="about-card">
-            <h3>Digital Innovation</h3>
-            <p>
-              Understanding how technology creates
-              new opportunities for businesses.
-            </p>
-          </div>
+          <CardAbout
+            title="Digital Innovation"
+            description="Understanding how technology creates new opportunities for businesses."
+          />
         </div>
       </section>
 

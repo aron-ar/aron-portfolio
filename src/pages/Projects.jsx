@@ -1,3 +1,4 @@
+import CardProjects from "../components/CardProjects";
 import "../styles/projects.css";
 
 function Projects() {
@@ -16,95 +17,37 @@ function Projects() {
 
       <section className="projects-list">
 
-        <article className="project-card">
-          <div className="project-top">
-            <span className="project-status">In Progress</span>
-            <span className="project-number">01</span>
-          </div>
+        <CardProjects
+          number="01"
+          status="In Progress"
+          title="Manufacturing Data Analytics"
+          description="Designing a data model for collecting and connecting production information across different manufacturing stages. The project uses ISA-95 concepts as a basis for organizing production data and supporting business intelligence."
+          technologies={["ISA-95", "Data Modeling", "Business Intelligence"]}
+        />
 
-          <h2>Manufacturing Data Analytics</h2>
+        <CardProjects
+          number="02"
+          status="In Progress"
+          title="Personal Item Inventory"
+          description="Defining a digital solution to help users organize and manage their personal belongings. The project focuses on identifying user needs, defining product requirements, and designing the initial solution."
+          technologies={["Product Design", "Requirements Analysis", "Inventory Management"]}
+        />
 
-          <p>
-            Designing a data model for collecting and connecting
-            production information across different manufacturing
-            stages. The project uses ISA-95 concepts as a basis
-            for organizing production data and supporting
-            business intelligence.
-          </p>
+        <CardProjects
+          number="03"
+          status="Selected Experience"
+          title="Power BI & Business Intelligence"
+          description="Developing knowledge and practical solutions in data preparation, data modeling, dashboard design, and reporting to transform business data into useful information."
+          technologies={["Power BI", "DAX", "Data Visualization", "Excel"]}
+        />
 
-          <div className="project-tags">
-            <span>ISA-95</span>
-            <span>Data Modeling</span>
-            <span>Business Intelligence</span>
-          </div>
-        </article>
-
-        <article className="project-card">
-          <div className="project-top">
-            <span className="project-status">In Progress</span>
-            <span className="project-number">02</span>
-          </div>
-
-          <h2>Personal Item Inventory</h2>
-
-          <p>
-            Defining a digital solution to help users organize
-            and manage their personal belongings. The project
-            focuses on identifying user needs, defining product
-            requirements, and designing the initial solution.
-          </p>
-
-          <div className="project-tags">
-            <span>Product Design</span>
-            <span>Requirements Analysis</span>
-            <span>Inventory Management</span>
-          </div>
-        </article>
-
-        <article className="project-card">
-          <div className="project-top">
-            <span className="project-status">Selected Experience</span>
-            <span className="project-number">03</span>
-          </div>
-
-          <h2>Power BI & Business Intelligence</h2>
-
-          <p>
-            Developing knowledge and practical solutions in
-            data preparation, data modeling, dashboard design,
-            and reporting to transform business data into
-            useful information.
-          </p>
-
-          <div className="project-tags">
-            <span>Power BI</span>
-            <span>DAX</span>
-            <span>Data Visualization</span>
-            <span>Excel</span>
-          </div>
-        </article>
-
-        <article className="project-card">
-          <div className="project-top">
-            <span className="project-status">Selected Experience</span>
-            <span className="project-number">04</span>
-          </div>
-
-          <h2>Business Process Applications</h2>
-
-          <p>
-            Exploring low-code solutions to simplify business
-            workflows, organize operational information, and
-            improve access to data through applications and
-            dashboards.
-          </p>
-
-          <div className="project-tags">
-            <span>AppSheet</span>
-            <span>Google Sheets</span>
-            <span>Looker Studio</span>
-          </div>
-        </article>
+        <CardProjects
+          number="04"
+          status="Selected Experience"
+          title="Business Process Applications"
+          description="Exploring low-code solutions to simplify business workflows, organize operational information, and improve access to data through applications and dashboards."
+          technologies={["AppSheet", "Google Sheets", "Looker Studio"]}
+        />
 
       </section>
 
