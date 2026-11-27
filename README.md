@@ -1,16 +1,82 @@
-# React + Vite
+# Aron Arias Rado — Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio website built with React and Vite to present my professional background, technical skills, and projects related to IT, business innovation, and data analytics.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio provides information about my education, professional experience, technical interests, and selected projects.
 
-## React Compiler
+It includes four main sections:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Home:** Introduction, technical skills, and featured projects.
+- **About:** Education, professional background, technical skills, and areas of interest.
+- **Projects:** A collection of selected projects and their technologies.
+- **Contact:** Contact information and a message form.
 
-## Expanding the ESLint configuration
+## Technologies
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- React Router DOM
+- HTML5
+- CSS3
+- Vite
+
+
+## Getting Started
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/aron-ar/aron-portfolio.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd aron-portfolio
+```
+
+3. Install the dependencies:
+
+```bash
+npm install
+```
+
+### Run the Development Server
+
+Start the local development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the application.
+
+### Meaningful Git commits
+```bash
+6875c21 work environment configuration
+78f723c feat: create basic portfolio navigation
+31d655c feat: implement portfolio home page
+7af2506 feat: implement about page
+69addbc feat: implement projects page
+c6ea68d feat: implement contact page
+eb79537 improvement in CSS
+ba76ef8 reused cards
+```
+
+## Contact
+
+- **Email:** aron.ar.data@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/aron-arias-rado
+- **GitHub:** https://github.com/aron-ar
+
