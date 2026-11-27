@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
+import "../styles/Home.css";
 
 function Home() {
   return (
     <div>
 
-      {/* HERO SECTION: Main introduction */}
       <section className="hero container">
 
-        <div className="hero-text">
+        <div>
           <p className="subtitle">WELCOME TO MY PORTFOLIO</p>
 
           <h1>Hello, I'm <span>Aron Arias Rado.</span></h1>
@@ -25,21 +25,16 @@ function Home() {
               View My Projects
             </Link>
 
-            <Link to="/contact" className="button secondary-button">
+            <Link to="/contact" className="button primary-button">
               Contact Me
             </Link>
           </div>
         </div>
 
-        {/* Initials instead of a profile photograph */}
-        <div className="avatar">
-          AR
-        </div>
 
       </section>
 
 
-      {/* ABOUT SECTION: Short professional introduction */}
       <section className="home-section container">
 
         <h2>About Me</h2>
@@ -59,7 +54,6 @@ function Home() {
       </section>
 
 
-      {/* SKILLS SECTION: Main technical skills */}
       <section className="home-section container">
 
         <h2>Technical Skills</h2>
@@ -75,7 +69,6 @@ function Home() {
       </section>
 
 
-      {/* PROJECTS SECTION: Selected projects */}
       <section className="home-section container">
 
         <h2>Featured Projects</h2>

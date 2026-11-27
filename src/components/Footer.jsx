@@ -1,4 +1,5 @@
-// Información que aparece al final de todas las páginas.
+import "../styles/Footer.css";
+
 function Footer() {
   return (
     <footer className="footer">

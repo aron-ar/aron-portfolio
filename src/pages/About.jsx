@@ -1,10 +1,12 @@
+import "../styles/about.css";
+
 
 function About() {
   return (
     <div className="about-page">
 
+      <p className="section-label">GET TO KNOW ME</p>
       <section className="about-intro">
-        <p className="section-label">GET TO KNOW ME</p>
         <h1>About Me</h1>
 
         <p>
@@ -37,10 +39,10 @@ function About() {
         <h2>Education</h2>
 
         <div className="about-card">
-          <h3>Master's Degree in IT Innovations in Business</h3>
-          <p className="card-subtitle">
+          <h3>IT Innovations in Business</h3>
+          <h4 className="card-subtitle">
             Ural Federal University
-          </p>
+          </h4>
           <p>
             Focused on the application of information
             technologies and innovation in business.
@@ -56,7 +58,7 @@ function About() {
           <div className="skills-list">
             <span>SAP PP</span>
             <span>SAP QM</span>
-            <span>SAP MM (Basic)</span>
+            <span>SAP MM</span>
           </div>
         </div>
 

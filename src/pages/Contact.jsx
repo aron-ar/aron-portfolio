@@ -1,19 +1,17 @@
 
 import { useState } from "react";
+import "../styles/contact.css";
 
 function Contact() {
 
-  // Stores the information entered in the form
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     message: ""
   });
 
-  // Stores the confirmation message
   const [submitted, setSubmitted] = useState(false);
 
-  // Updates the corresponding field
   function handleChange(event) {
     const { name, value } = event.target;
 
@@ -25,13 +23,11 @@ function Contact() {
     setSubmitted(false);
   }
 
-  // Handles form submission
   function handleSubmit(event) {
     event.preventDefault();
 
     setSubmitted(true);
 
-    // Clears the form after submission
     setFormData({
       name: "",
       email: "",
@@ -42,9 +38,8 @@ function Contact() {
   return (
     <div className="contact-page">
 
-      {/* Page introduction */}
+      <p className="section-label">GET IN TOUCH</p>
       <section className="contact-intro">
-        <p className="section-label">GET IN TOUCH</p>
         <h1>Contact Me</h1>
 
         <p>
@@ -56,7 +51,6 @@ function Contact() {
 
       <div className="contact-container">
 
-        {/* Contact information */}
         <section className="contact-info">
           <h2>Let's Connect</h2>
 
@@ -95,7 +89,6 @@ function Contact() {
           </div>
         </section>
 
-        {/* Contact form */}
         <section className="contact-form-section">
           <h2>Send Me a Message</h2>
 

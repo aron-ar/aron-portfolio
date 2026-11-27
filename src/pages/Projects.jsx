@@ -1,11 +1,11 @@
+import "../styles/projects.css";
 
 function Projects() {
   return (
     <div className="projects-page">
 
-      {/* Page introduction */}
+      <p className="section-label">MY WORK</p>
       <section className="projects-intro">
-        <p className="section-label">MY WORK</p>
         <h1>Projects</h1>
         <p>
           A selection of projects related to data analytics,
@@ -14,10 +14,8 @@ function Projects() {
         </p>
       </section>
 
-      {/* Project list */}
       <section className="projects-list">
 
-        {/* Project 1 */}
         <article className="project-card">
           <div className="project-top">
             <span className="project-status">In Progress</span>
@@ -41,7 +39,6 @@ function Projects() {
           </div>
         </article>
 
-        {/* Project 2 */}
         <article className="project-card">
           <div className="project-top">
             <span className="project-status">In Progress</span>
@@ -64,7 +61,6 @@ function Projects() {
           </div>
         </article>
 
-        {/* Project 3 */}
         <article className="project-card">
           <div className="project-top">
             <span className="project-status">Selected Experience</span>
@@ -88,7 +84,6 @@ function Projects() {
           </div>
         </article>
 
-        {/* Project 4 */}
         <article className="project-card">
           <div className="project-top">
             <span className="project-status">Selected Experience</span>
